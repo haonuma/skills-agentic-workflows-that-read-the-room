@@ -10,6 +10,10 @@ permissions:
 tools:
   edit:
   web-fetch:
+network:
+  allowed:
+    - github.com
+    - github.blog
 safe-outputs:
   create-pull-request:
     title-prefix: "Mona: "
@@ -25,12 +29,14 @@ safe-outputs:
 Refresh `site/content/github-info.md` with concise, practical updates for Mona's website.
 
 1. Read `notes/mona-notes.md` and follow its editorial guidance.
-2. Fetch `https://github.blog/latest/` and `https://github.blog/changelog/`.
+2. Use these official sources:
+   - **GitHub Blog:** `https://github.blog/latest/`
+   - **GitHub Changelog:** `https://github.blog/changelog/`
 3. Select only recent, developer-relevant updates from those official sources.
 4. Update `site/content/github-info.md` with accurate, short summaries that name the source.
 5. Do not modify any other file.
 
 ## Safe Outputs
 
-- Use `create-pull-request` to propose the content update for Mona to review; do not write directly to `main`.
+- Create and open a pull request for Mona to review using the `create-pull-request` safe output; do not write directly to `main`.
 - Use `noop` with a short explanation when there is no material website update to propose.
