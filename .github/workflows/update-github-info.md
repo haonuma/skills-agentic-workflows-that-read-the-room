@@ -14,6 +14,7 @@ network:
   allowed:
     - github.com
     - github.blog
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     title-prefix: "Mona: "
@@ -32,6 +33,7 @@ Refresh `site/content/github-info.md` with concise, practical updates for Mona's
 2. Use these official sources:
    - **GitHub Blog:** `https://github.blog/latest/`
    - **GitHub Changelog:** `https://github.blog/changelog/`
+  - **Awesome Copilot Workflows:** `https://awesome-copilot.github.com/workflows/`
 3. Select only recent, developer-relevant updates from those official sources.
 4. Update `site/content/github-info.md` with accurate, short summaries that name the source.
 5. Do not modify any other file.
